@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://yousifamr.com"><img src="https://img.shields.io/badge/Portfolio-yousifamr.com-161b22?style=flat-square&logo=googlechrome&logoColor=d9b8ff" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/yousif-amr/"><img src="https://img.shields.io/badge/LinkedIn-yousif--amr-161b22?style=flat-square&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>
-  <a href="mailto:contact@yousifamr.com"><img src="https://img.shields.io/badge/Email-contact%40yousifamr.com-161b22?style=flat-square&logo=gmail&logoColor=e6edf3" alt="Email" /></a>
+  <a href="https://yousifamr.com"><img src="https://img.shields.io/badge/Portfolio-yousifamr.com-222222?style=flat-square&labelColor=171717&logo=googlechrome&logoColor=D9B8FF" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yousif-amr/"><img src="https://img.shields.io/badge/LinkedIn-yousif--amr-222222?style=flat-square&labelColor=171717&logo=linkedin&logoColor=D9B8FF" alt="LinkedIn" /></a>
+  <a href="mailto:contact@yousifamr.com"><img src="https://img.shields.io/badge/Email-contact%40yousifamr.com-222222?style=flat-square&labelColor=171717&logo=gmail&logoColor=D9B8FF" alt="Email" /></a>
 </p>
