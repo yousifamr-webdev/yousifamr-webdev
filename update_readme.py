@@ -80,101 +80,165 @@ def calculate_age():
     return f"{years}y {months}m {days}d"
 
 
+COMMON_STYLES = """
+    .frame { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    .titlebar { fill: #f6f8fa; }
+    .titlebar-border { stroke: #d0d7de; stroke-width: 1; }
+    .win-title { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 12px; fill: #57606a; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13.5px; fill: #24292f; }
+    .prompt { fill: #0969da; font-weight: 700; }
+    .key { fill: #0969da; font-weight: 600; }
+    .section { fill: #6e7781; font-size: 11px; letter-spacing: 0.08em; font-weight: 600; }
+    .muted { fill: #57606a; }
+    .divider { stroke: #e5e7eb; stroke-width: 1; }
+    .stat-box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .stat-val { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 16px; font-weight: 700; fill: #24292f; }
+    .stat-lbl { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; fill: #57606a; }
+
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #0d1117; stroke: #30363d; }
+      .titlebar { fill: #161b22; }
+      .titlebar-border { stroke: #30363d; }
+      .win-title { fill: #8b949e; }
+      .mono { fill: #e6edf3; }
+      .prompt { fill: #d9b8ff; }
+      .key { fill: #79c0ff; }
+      .section { fill: #8b949e; }
+      .muted { fill: #8b949e; }
+      .divider { stroke: #21262d; }
+      .stat-box { fill: #161b22; stroke: #30363d; }
+      .stat-val { fill: #e6edf3; }
+      .stat-lbl { fill: #8b949e; }
+    }
+"""
+
+
+def build_desktop_svg(repos, formatted_commits, formatted_loc, uptime_str):
+    return f"""<svg width="840" height="378" viewBox="0 0 840 378" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>{COMMON_STYLES}</style>
+
+  <rect x="0.5" y="0.5" width="839" height="377" rx="10" class="frame"/>
+  <path d="M1 10C1 4.477 5.477 0 11 0H829C834.523 0 839 4.477 839 10V36H1V10Z" class="titlebar"/>
+  <line x1="1" y1="36" x2="839" y2="36" class="titlebar-border"/>
+
+  <circle cx="20" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="420" y="22" text-anchor="middle" class="win-title">yousifamr-webdev — neofetch</text>
+
+  <text x="28" y="64" class="mono"><tspan class="prompt">❯</tspan> <tspan class="muted">neofetch --user</tspan> <tspan class="prompt">yousifamr-webdev</tspan></text>
+  <line x1="28" y1="76" x2="812" y2="76" class="divider"/>
+
+  <!-- Two-column info layout -->
+  <text x="28" y="100" class="mono section">SYSTEM</text>
+  <text x="28" y="122" class="mono"><tspan class="key">Role:</tspan>      Full-Stack Software Engineer</text>
+  <text x="28" y="144" class="mono"><tspan class="key">Location:</tspan>  Cairo, Egypt</text>
+  <text x="28" y="166" class="mono"><tspan class="key">OS / IDE:</tspan>  Caffeine · VS Code</text>
+  <text x="28" y="188" class="mono"><tspan class="key">Uptime:</tspan>    {uptime_str}</text>
+
+  <text x="410" y="100" class="mono section">STACK</text>
+  <text x="410" y="122" class="mono"><tspan class="key">Languages:</tspan> TypeScript, JS, PHP, SQL</text>
+  <text x="410" y="144" class="mono"><tspan class="key">Backend:</tspan>   NestJS, Express, Laravel</text>
+  <text x="410" y="166" class="mono"><tspan class="key">Frontend:</tspan>  React, Next.js, Tailwind</text>
+  <text x="410" y="188" class="mono"><tspan class="key">Infra:</tspan>     MongoDB, Postgres, Redis, S3</text>
+
+  <line x1="28" y1="214" x2="812" y2="214" class="divider"/>
+
+  <!-- Stats Cards -->
+  <text x="28" y="238" class="mono section">GITHUB ACTIVITY</text>
+  <rect x="28" y="252" width="184" height="58" rx="7" class="stat-box"/>
+  <text x="44" y="278" class="stat-val">{repos}</text>
+  <text x="44" y="297" class="stat-lbl">Repositories</text>
+
+  <rect x="226" y="252" width="184" height="58" rx="7" class="stat-box"/>
+  <text x="242" y="278" class="stat-val">{formatted_commits}</text>
+  <text x="242" y="297" class="stat-lbl">Commits</text>
+
+  <rect x="424" y="252" width="204" height="58" rx="7" class="stat-box"/>
+  <text x="440" y="278" class="stat-val">{formatted_loc}</text>
+  <text x="440" y="297" class="stat-lbl">Lines Added</text>
+
+  <!-- Neofetch color swatches -->
+  <rect x="652" y="275" width="22" height="12" rx="2" fill="#ff5f56"/>
+  <rect x="679" y="275" width="22" height="12" rx="2" fill="#ffbd2e"/>
+  <rect x="706" y="275" width="22" height="12" rx="2" fill="#27c93f"/>
+  <rect x="733" y="275" width="22" height="12" rx="2" fill="#58a6ff"/>
+  <rect x="760" y="275" width="22" height="12" rx="2" fill="#d9b8ff"/>
+  <rect x="787" y="275" width="22" height="12" rx="2" fill="#79c0ff"/>
+
+  <text x="28" y="346" class="mono muted" style="font-size: 12px;">Auto-updated daily via GitHub Actions</text>
+  <text x="812" y="346" text-anchor="end" class="mono muted" style="font-size: 12px;">yousifamr.com</text>
+</svg>
+"""
+
+
+def build_mobile_svg(repos, formatted_commits, formatted_loc, uptime_str):
+    return f"""<svg width="390" height="456" viewBox="0 0 390 456" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>{COMMON_STYLES}</style>
+
+  <rect x="0.5" y="0.5" width="389" height="455" rx="10" class="frame"/>
+  <path d="M1 10C1 4.477 5.477 0 11 0H379C384.523 0 389 4.477 389 10V36H1V10Z" class="titlebar"/>
+  <line x1="1" y1="36" x2="389" y2="36" class="titlebar-border"/>
+
+  <circle cx="20" cy="18" r="5" fill="#ff5f56"/>
+  <circle cx="36" cy="18" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="18" r="5" fill="#27c93f"/>
+  <text x="210" y="22" text-anchor="middle" class="win-title">neofetch</text>
+
+  <text x="20" y="62" class="mono"><tspan class="prompt">❯</tspan> <tspan class="muted">neofetch</tspan> <tspan class="prompt">yousifamr-webdev</tspan></text>
+  <line x1="20" y1="74" x2="370" y2="74" class="divider"/>
+
+  <text x="20" y="96" class="mono section">SYSTEM</text>
+  <text x="20" y="118" class="mono"><tspan class="key">Role:</tspan>     Full-Stack Engineer</text>
+  <text x="20" y="138" class="mono"><tspan class="key">Location:</tspan> Cairo, Egypt</text>
+  <text x="20" y="158" class="mono"><tspan class="key">OS / IDE:</tspan> Caffeine · VS Code</text>
+  <text x="20" y="178" class="mono"><tspan class="key">Uptime:</tspan>   {uptime_str}</text>
+
+  <text x="20" y="210" class="mono section">STACK</text>
+  <text x="20" y="232" class="mono"><tspan class="key">Langs:</tspan>    TS, JS, PHP, SQL</text>
+  <text x="20" y="252" class="mono"><tspan class="key">Backend:</tspan>  NestJS, Express, Laravel</text>
+  <text x="20" y="272" class="mono"><tspan class="key">Frontend:</tspan> React, Next.js, Tailwind</text>
+  <text x="20" y="292" class="mono"><tspan class="key">Infra:</tspan>    Mongo, Postgres, Redis, S3</text>
+
+  <line x1="20" y1="312" x2="370" y2="312" class="divider"/>
+
+  <!-- 3 Stat Cards across 350px -->
+  <rect x="20" y="330" width="106" height="58" rx="7" class="stat-box"/>
+  <text x="32" y="356" class="stat-val">{repos}</text>
+  <text x="32" y="374" class="stat-lbl">Repos</text>
+
+  <rect x="136" y="330" width="106" height="58" rx="7" class="stat-box"/>
+  <text x="148" y="356" class="stat-val">{formatted_commits}</text>
+  <text x="148" y="374" class="stat-lbl">Commits</text>
+
+  <rect x="252" y="330" width="118" height="58" rx="7" class="stat-box"/>
+  <text x="264" y="356" class="stat-val">{formatted_loc}</text>
+  <text x="264" y="374" class="stat-lbl">Lines Added</text>
+
+  <!-- Palette swatches centered -->
+  <rect x="20" y="412" width="22" height="10" rx="2" fill="#ff5f56"/>
+  <rect x="47" y="412" width="22" height="10" rx="2" fill="#ffbd2e"/>
+  <rect x="74" y="412" width="22" height="10" rx="2" fill="#27c93f"/>
+  <rect x="101" y="412" width="22" height="10" rx="2" fill="#58a6ff"/>
+  <rect x="128" y="412" width="22" height="10" rx="2" fill="#d9b8ff"/>
+  <rect x="155" y="412" width="22" height="10" rx="2" fill="#79c0ff"/>
+
+  <text x="370" y="421" text-anchor="end" class="mono muted" style="font-size: 11.5px;">yousifamr.com</text>
+</svg>
+"""
+
+
 def main():
     repos, commits, loc = fetch_github_stats()
     uptime_str = calculate_age()
     formatted_commits = f"{commits:,}"
     formatted_loc = f"{loc:,}"
 
-    svg_template = f"""<svg width="720" height="390" viewBox="0 0 720 390" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    .frame {{ fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }}
-    .titlebar {{ fill: #f6f8fa; }}
-    .titlebar-border {{ stroke: #d0d7de; stroke-width: 1; }}
-    .win-title {{ font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 12px; fill: #57606a; }}
-    .mono {{ font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13px; fill: #24292f; }}
-    .prompt {{ fill: #0969da; font-weight: 700; }}
-    .key {{ fill: #0969da; font-weight: 600; }}
-    .section {{ fill: #6e7781; font-size: 11.5px; letter-spacing: 0.06em; font-weight: 600; }}
-    .muted {{ fill: #57606a; }}
-    .divider {{ stroke: #e5e7eb; stroke-width: 1; }}
-    .stat-box {{ fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }}
-    .stat-val {{ font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 15px; font-weight: 700; fill: #24292f; }}
-    .stat-lbl {{ font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; fill: #57606a; }}
-
-    @media (prefers-color-scheme: dark) {{
-      .frame {{ fill: #0d1117; stroke: #30363d; }}
-      .titlebar {{ fill: #161b22; }}
-      .titlebar-border {{ stroke: #30363d; }}
-      .win-title {{ fill: #8b949e; }}
-      .mono {{ fill: #e6edf3; }}
-      .prompt {{ fill: #d9b8ff; }}
-      .key {{ fill: #79c0ff; }}
-      .section {{ fill: #8b949e; }}
-      .muted {{ fill: #8b949e; }}
-      .divider {{ stroke: #21262d; }}
-      .stat-box {{ fill: #161b22; stroke: #30363d; }}
-      .stat-val {{ fill: #e6edf3; }}
-      .stat-lbl {{ fill: #8b949e; }}
-    }}
-  </style>
-
-  <!-- Terminal Window -->
-  <rect x="0.5" y="0.5" width="719" height="389" rx="10" class="frame"/>
-  <path d="M1 10C1 4.477 5.477 0 11 0H709C714.523 0 719 4.477 719 10V36H1V10Z" class="titlebar"/>
-  <line x1="1" y1="36" x2="719" y2="36" class="titlebar-border"/>
-
-  <!-- Traffic lights -->
-  <circle cx="20" cy="18" r="5.5" fill="#ff5f56"/>
-  <circle cx="38" cy="18" r="5.5" fill="#ffbd2e"/>
-  <circle cx="56" cy="18" r="5.5" fill="#27c93f"/>
-  <text x="360" y="22" text-anchor="middle" class="win-title">yousifamr-webdev — neofetch</text>
-
-  <!-- Command Header -->
-  <text x="28" y="64" class="mono"><tspan class="prompt">❯</tspan> <tspan class="muted">neofetch --user</tspan> <tspan class="prompt">yousifamr-webdev</tspan></text>
-  <line x1="28" y1="76" x2="692" y2="76" class="divider"/>
-
-  <!-- System -->
-  <text x="28" y="98" class="mono section">SYSTEM</text>
-  <text x="28" y="120" class="mono"><tspan class="key">Role:</tspan>       Full-Stack Software Engineer</text>
-  <text x="28" y="140" class="mono"><tspan class="key">Location:</tspan>   Cairo, Egypt</text>
-  <text x="28" y="160" class="mono"><tspan class="key">OS / IDE:</tspan>   Caffeine · VS Code</text>
-  <text x="28" y="180" class="mono"><tspan class="key">Uptime:</tspan>     {uptime_str}</text>
-
-  <!-- Stack -->
-  <text x="28" y="212" class="mono section">STACK</text>
-  <text x="28" y="234" class="mono"><tspan class="key">Languages:</tspan>  TypeScript, JavaScript, PHP, SQL</text>
-  <text x="28" y="254" class="mono"><tspan class="key">Backend:</tspan>    NestJS, Express, Laravel, GraphQL, Socket.IO</text>
-  <text x="28" y="274" class="mono"><tspan class="key">Frontend:</tspan>   React, Next.js, Tailwind CSS</text>
-  <text x="28" y="294" class="mono"><tspan class="key">Data/Infra:</tspan> MongoDB, PostgreSQL, Redis, Docker, AWS S3</text>
-
-  <!-- Stats Cards -->
-  <rect x="28" y="318" width="142" height="50" rx="6" class="stat-box"/>
-  <text x="42" y="340" class="stat-val">{repos}</text>
-  <text x="42" y="357" class="stat-lbl">Repositories</text>
-
-  <rect x="182" y="318" width="142" height="50" rx="6" class="stat-box"/>
-  <text x="196" y="340" class="stat-val">{formatted_commits}</text>
-  <text x="196" y="357" class="stat-lbl">Commits</text>
-
-  <rect x="336" y="318" width="166" height="50" rx="6" class="stat-box"/>
-  <text x="350" y="340" class="stat-val">{formatted_loc}</text>
-  <text x="350" y="357" class="stat-lbl">Lines Added</text>
-
-  <!-- Neofetch color swatches -->
-  <rect x="526" y="330" width="22" height="12" rx="2" fill="#ff5f56"/>
-  <rect x="552" y="330" width="22" height="12" rx="2" fill="#ffbd2e"/>
-  <rect x="578" y="330" width="22" height="12" rx="2" fill="#27c93f"/>
-  <rect x="604" y="330" width="22" height="12" rx="2" fill="#58a6ff"/>
-  <rect x="630" y="330" width="22" height="12" rx="2" fill="#d9b8ff"/>
-  <rect x="656" y="330" width="22" height="12" rx="2" fill="#79c0ff"/>
-
-  <text x="526" y="362" class="mono muted" style="font-size: 11.5px;">contact@yousifamr.com</text>
-</svg>
-"""
-
     with open("neofetch.svg", "w", encoding="utf-8", newline="\n") as f:
-        f.write(svg_template)
+        f.write(build_desktop_svg(repos, formatted_commits, formatted_loc, uptime_str))
+
+    with open("neofetch-mobile.svg", "w", encoding="utf-8", newline="\n") as f:
+        f.write(build_mobile_svg(repos, formatted_commits, formatted_loc, uptime_str))
 
 
 if __name__ == "__main__":

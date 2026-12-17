@@ -1,0 +1,82 @@
+<svg width="390" height="456" viewBox="0 0 390 456" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .frame { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    .titlebar { fill: #f6f8fa; }
+    .titlebar-border { stroke: #d0d7de; stroke-width: 1; }
+    .win-title { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 12px; fill: #57606a; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13.5px; fill: #24292f; }
+    .prompt { fill: #0969da; font-weight: 700; }
+    .key { fill: #0969da; font-weight: 600; }
+    .section { fill: #6e7781; font-size: 11px; letter-spacing: 0.08em; font-weight: 600; }
+    .muted { fill: #57606a; }
+    .divider { stroke: #e5e7eb; stroke-width: 1; }
+    .stat-box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .stat-val { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 16px; font-weight: 700; fill: #24292f; }
+    .stat-lbl { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; fill: #57606a; }
+
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #0d1117; stroke: #30363d; }
+      .titlebar { fill: #161b22; }
+      .titlebar-border { stroke: #30363d; }
+      .win-title { fill: #8b949e; }
+      .mono { fill: #e6edf3; }
+      .prompt { fill: #d9b8ff; }
+      .key { fill: #79c0ff; }
+      .section { fill: #8b949e; }
+      .muted { fill: #8b949e; }
+      .divider { stroke: #21262d; }
+      .stat-box { fill: #161b22; stroke: #30363d; }
+      .stat-val { fill: #e6edf3; }
+      .stat-lbl { fill: #8b949e; }
+    }
+</style>
+
+  <rect x="0.5" y="0.5" width="389" height="455" rx="10" class="frame"/>
+  <path d="M1 10C1 4.477 5.477 0 11 0H379C384.523 0 389 4.477 389 10V36H1V10Z" class="titlebar"/>
+  <line x1="1" y1="36" x2="389" y2="36" class="titlebar-border"/>
+
+  <circle cx="20" cy="18" r="5" fill="#ff5f56"/>
+  <circle cx="36" cy="18" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="18" r="5" fill="#27c93f"/>
+  <text x="210" y="22" text-anchor="middle" class="win-title">neofetch</text>
+
+  <text x="20" y="62" class="mono"><tspan class="prompt">❯</tspan> <tspan class="muted">neofetch</tspan> <tspan class="prompt">yousifamr-webdev</tspan></text>
+  <line x1="20" y1="74" x2="370" y2="74" class="divider"/>
+
+  <text x="20" y="96" class="mono section">SYSTEM</text>
+  <text x="20" y="118" class="mono"><tspan class="key">Role:</tspan>     Full-Stack Engineer</text>
+  <text x="20" y="138" class="mono"><tspan class="key">Location:</tspan> Cairo, Egypt</text>
+  <text x="20" y="158" class="mono"><tspan class="key">OS / IDE:</tspan> Caffeine · VS Code</text>
+  <text x="20" y="178" class="mono"><tspan class="key">Uptime:</tspan>   24y 5m 29d</text>
+
+  <text x="20" y="210" class="mono section">STACK</text>
+  <text x="20" y="232" class="mono"><tspan class="key">Langs:</tspan>    TS, JS, PHP, SQL</text>
+  <text x="20" y="252" class="mono"><tspan class="key">Backend:</tspan>  NestJS, Express, Laravel</text>
+  <text x="20" y="272" class="mono"><tspan class="key">Frontend:</tspan> React, Next.js, Tailwind</text>
+  <text x="20" y="292" class="mono"><tspan class="key">Infra:</tspan>    Mongo, Postgres, Redis, S3</text>
+
+  <line x1="20" y1="312" x2="370" y2="312" class="divider"/>
+
+  <!-- 3 Stat Cards across 350px -->
+  <rect x="20" y="330" width="106" height="58" rx="7" class="stat-box"/>
+  <text x="32" y="356" class="stat-val">10</text>
+  <text x="32" y="374" class="stat-lbl">Repos</text>
+
+  <rect x="136" y="330" width="106" height="58" rx="7" class="stat-box"/>
+  <text x="148" y="356" class="stat-val">179</text>
+  <text x="148" y="374" class="stat-lbl">Commits</text>
+
+  <rect x="252" y="330" width="118" height="58" rx="7" class="stat-box"/>
+  <text x="264" y="356" class="stat-val">161,763</text>
+  <text x="264" y="374" class="stat-lbl">Lines Added</text>
+
+  <!-- Palette swatches centered -->
+  <rect x="20" y="412" width="22" height="10" rx="2" fill="#ff5f56"/>
+  <rect x="47" y="412" width="22" height="10" rx="2" fill="#ffbd2e"/>
+  <rect x="74" y="412" width="22" height="10" rx="2" fill="#27c93f"/>
+  <rect x="101" y="412" width="22" height="10" rx="2" fill="#58a6ff"/>
+  <rect x="128" y="412" width="22" height="10" rx="2" fill="#d9b8ff"/>
+  <rect x="155" y="412" width="22" height="10" rx="2" fill="#79c0ff"/>
+
+  <text x="370" y="421" text-anchor="end" class="mono muted" style="font-size: 11.5px;">yousifamr.com</text>
+</svg>
