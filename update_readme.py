@@ -81,33 +81,33 @@ def calculate_age():
 
 
 COMMON_STYLES = """
-    .frame { fill: #F8FAFC; stroke: #E2E8F0; stroke-width: 1; }
-    .titlebar { fill: #FFFFFF; }
-    .titlebar-border { stroke: #E2E8F0; stroke-width: 1; }
+    .frame { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    .titlebar { fill: #f6f8fa; }
+    .titlebar-border { stroke: #d0d7de; stroke-width: 1; }
     .win-title { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 12px; fill: #64748B; }
     .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13.5px; fill: #0F172A; }
     .prompt { fill: #263BAA; font-weight: 700; }
     .key { fill: #263BAA; font-weight: 600; }
     .section { fill: #64748B; font-size: 11px; letter-spacing: 0.08em; font-weight: 600; }
     .muted { fill: #64748B; }
-    .divider { stroke: #E2E8F0; stroke-width: 1; }
-    .stat-box { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1; }
+    .divider { stroke: #d0d7de; stroke-width: 1; }
+    .stat-box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
     .stat-val { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 16px; font-weight: 700; fill: #0F172A; }
     .stat-lbl { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; fill: #64748B; }
     .watermark { fill: #263BAA; opacity: 0.045; }
 
     @media (prefers-color-scheme: dark) {
-      .frame { fill: #0D0D0D; stroke: #262626; }
-      .titlebar { fill: #171717; }
-      .titlebar-border { stroke: #262626; }
+      .frame { fill: #0d1117; stroke: #30363d; }
+      .titlebar { fill: #161b22; }
+      .titlebar-border { stroke: #30363d; }
       .win-title { fill: #9CA3AF; }
       .mono { fill: #F3F4F6; }
       .prompt { fill: #D9B8FF; }
       .key { fill: #D9B8FF; }
       .section { fill: #9CA3AF; }
       .muted { fill: #9CA3AF; }
-      .divider { stroke: #262626; }
-      .stat-box { fill: #171717; stroke: #262626; }
+      .divider { stroke: #21262d; }
+      .stat-box { fill: #161b22; stroke: #30363d; }
       .stat-val { fill: #F3F4F6; }
       .stat-lbl { fill: #9CA3AF; }
       .watermark { fill: #D9B8FF; opacity: 0.055; }
