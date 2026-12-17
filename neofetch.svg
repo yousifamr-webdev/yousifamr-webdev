@@ -1,35 +1,35 @@
 <svg width="840" height="378" viewBox="0 0 840 378" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .frame { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
-    .titlebar { fill: #f6f8fa; }
-    .titlebar-border { stroke: #d0d7de; stroke-width: 1; }
-    .win-title { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 12px; fill: #57606a; }
-    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13.5px; fill: #24292f; }
-    .prompt { fill: #0969da; font-weight: 700; }
-    .key { fill: #0969da; font-weight: 600; }
-    .section { fill: #6e7781; font-size: 11px; letter-spacing: 0.08em; font-weight: 600; }
-    .muted { fill: #57606a; }
-    .divider { stroke: #e5e7eb; stroke-width: 1; }
-    .stat-box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
-    .stat-val { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 16px; font-weight: 700; fill: #24292f; }
-    .stat-lbl { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; fill: #57606a; }
-    .watermark { fill: #263baa; opacity: 0.045; }
+    .frame { fill: #F8FAFC; stroke: #E2E8F0; stroke-width: 1; }
+    .titlebar { fill: #FFFFFF; }
+    .titlebar-border { stroke: #E2E8F0; stroke-width: 1; }
+    .win-title { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 12px; fill: #64748B; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 13.5px; fill: #0F172A; }
+    .prompt { fill: #263BAA; font-weight: 700; }
+    .key { fill: #263BAA; font-weight: 600; }
+    .section { fill: #64748B; font-size: 11px; letter-spacing: 0.08em; font-weight: 600; }
+    .muted { fill: #64748B; }
+    .divider { stroke: #E2E8F0; stroke-width: 1; }
+    .stat-box { fill: #FFFFFF; stroke: #E2E8F0; stroke-width: 1; }
+    .stat-val { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 16px; font-weight: 700; fill: #0F172A; }
+    .stat-lbl { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 11px; fill: #64748B; }
+    .watermark { fill: #263BAA; opacity: 0.045; }
 
     @media (prefers-color-scheme: dark) {
-      .frame { fill: #0d1117; stroke: #30363d; }
-      .titlebar { fill: #161b22; }
-      .titlebar-border { stroke: #30363d; }
-      .win-title { fill: #8b949e; }
-      .mono { fill: #e6edf3; }
-      .prompt { fill: #d9b8ff; }
-      .key { fill: #79c0ff; }
-      .section { fill: #8b949e; }
-      .muted { fill: #8b949e; }
-      .divider { stroke: #21262d; }
-      .stat-box { fill: #161b22; stroke: #30363d; }
-      .stat-val { fill: #e6edf3; }
-      .stat-lbl { fill: #8b949e; }
-      .watermark { fill: #d9b8ff; opacity: 0.055; }
+      .frame { fill: #0D0D0D; stroke: #262626; }
+      .titlebar { fill: #171717; }
+      .titlebar-border { stroke: #262626; }
+      .win-title { fill: #9CA3AF; }
+      .mono { fill: #F3F4F6; }
+      .prompt { fill: #D9B8FF; }
+      .key { fill: #D9B8FF; }
+      .section { fill: #9CA3AF; }
+      .muted { fill: #9CA3AF; }
+      .divider { stroke: #262626; }
+      .stat-box { fill: #171717; stroke: #262626; }
+      .stat-val { fill: #F3F4F6; }
+      .stat-lbl { fill: #9CA3AF; }
+      .watermark { fill: #D9B8FF; opacity: 0.055; }
     }
 </style>
   <defs>
@@ -44,7 +44,7 @@
 
   <!-- Oversized cropped YA watermark on right -->
   <g clip-path="url(#body-clip-desktop)">
-    <g transform="translate(530, 12) scale(1.18)" class="watermark">
+    <g transform="translate(525, 10) scale(1.38)" class="watermark">
       <g transform="translate(-360, -385)">
         
     <g transform="matrix(1.2383915,0,0,1.2383915,-135.15622,-128.7314)">
@@ -90,11 +90,11 @@
   <text x="44" y="297" class="stat-lbl">Repositories</text>
 
   <rect x="226" y="252" width="184" height="58" rx="7" class="stat-box"/>
-  <text x="242" y="278" class="stat-val">180</text>
+  <text x="242" y="278" class="stat-val">181</text>
   <text x="242" y="297" class="stat-lbl">Commits</text>
 
   <rect x="424" y="252" width="204" height="58" rx="7" class="stat-box"/>
-  <text x="440" y="278" class="stat-val">162,039</text>
+  <text x="440" y="278" class="stat-val">162,138</text>
   <text x="440" y="297" class="stat-lbl">Lines Added</text>
 
   <!-- Neofetch color swatches -->
@@ -102,8 +102,8 @@
   <rect x="679" y="275" width="22" height="12" rx="2" fill="#ffbd2e"/>
   <rect x="706" y="275" width="22" height="12" rx="2" fill="#27c93f"/>
   <rect x="733" y="275" width="22" height="12" rx="2" fill="#58a6ff"/>
-  <rect x="760" y="275" width="22" height="12" rx="2" fill="#d9b8ff"/>
-  <rect x="787" y="275" width="22" height="12" rx="2" fill="#79c0ff"/>
+  <rect x="760" y="275" width="22" height="12" rx="2" fill="#D9B8FF"/>
+  <rect x="787" y="275" width="22" height="12" rx="2" fill="#E8D4FF"/>
 
   <text x="28" y="346" class="mono muted" style="font-size: 12px;">Auto-updated daily via GitHub Actions</text>
   <text x="812" y="346" text-anchor="end" class="mono muted" style="font-size: 12px;">yousifamr.com</text>
