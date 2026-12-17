@@ -84,7 +84,7 @@ def main():
     formatted_commits = f"{commits:,}"
     formatted_loc = f"{loc:,}"
     
-    svg_template = f"""<svg width="850" height="420" viewBox="0 0 850 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+    svg_template = f"""<svg width="560" height="420" viewBox="0 0 560 420" fill="none" xmlns="http://www.w3.org/2000/svg">
     <style>
         .bg {{ fill: #ffffff; }}
         .text {{ font-family: "Courier New", Courier, monospace; font-size: 14px; fill: #24292f; white-space: pre; }}
@@ -98,39 +98,31 @@ def main():
             .separator {{ fill: #8b949e; }}
         }}
     </style>
-    <rect width="850" height="420" rx="10" class="bg"/>
+    <rect width="560" height="420" rx="10" class="bg"/>
     <g class="text">
-
-        <text x="60" y="184">        __...__.............._..._      </text>
-        <text x="60" y="200">        \\ \\ / /__.._..._.___(_)/ _|     </text>
-        <text x="60" y="216">         .\\ V / _ \\| | | / __| | |_.      </text>
-        <text x="60" y="232">          ..| | (_) | |_| \\__ \\ |  _|.      </text>
-        <text x="60" y="248">          ..|_|\\___/ \\__,_|___/_|_|..      </text>
-        <text x="60" y="264">                                         </text>
-
-        <text x="380" y="40"><tspan class="title">yousifamr-webdev@github</tspan></text>
-        <text x="380" y="56" class="separator">------------------------------------------------</text>
+        <text x="28" y="40"><tspan class="title">yousifamr-webdev@github</tspan></text>
+        <text x="28" y="56" class="separator">------------------------------------------------</text>
         
-        <text x="380" y="80"><tspan class="title">OS:</tspan>                     Caffeine</text>
-        <text x="380" y="96"><tspan class="title">Uptime:</tspan>                 {uptime_str}</text>
-        <text x="380" y="112"><tspan class="title">Role:</tspan>                   Web Developer</text>
-        <text x="380" y="128"><tspan class="title">IDE:</tspan>                    VSCode</text>
+        <text x="28" y="80"><tspan class="title">OS:</tspan>                     Caffeine</text>
+        <text x="28" y="96"><tspan class="title">Uptime:</tspan>                 {uptime_str}</text>
+        <text x="28" y="112"><tspan class="title">Role:</tspan>                   Full-Stack Engineer</text>
+        <text x="28" y="128"><tspan class="title">IDE:</tspan>                    VSCode</text>
         
-        <text x="380" y="160"><tspan class="title">Languages.Programming:</tspan>   JavaScript, TypeScript, PHP</text>
-        <text x="380" y="176"><tspan class="title">Languages.Computer:</tspan>      HTML, CSS</text>
-        <text x="380" y="192"><tspan class="title">Languages.Real:</tspan>          Arabic, English</text>
+        <text x="28" y="160"><tspan class="title">Languages.Programming:</tspan>   JavaScript, TypeScript, PHP</text>
+        <text x="28" y="176"><tspan class="title">Languages.Computer:</tspan>      HTML, CSS</text>
+        <text x="28" y="192"><tspan class="title">Languages.Real:</tspan>          Arabic, English</text>
         
-        <text x="380" y="224"><tspan class="title">Tools.Framework:</tspan>         React, NextJS, Express, NestJS</text>
-        <text x="380" y="240"><tspan class="title">Tools.Workspace:</tspan>         Git, GitHub, Docker, Postman, Figma</text>
+        <text x="28" y="224"><tspan class="title">Tools.Framework:</tspan>         React, NextJS, Express, NestJS</text>
+        <text x="28" y="240"><tspan class="title">Tools.Workspace:</tspan>         Git, GitHub, Docker, Postman, Figma</text>
         
-        <text x="380" y="272" class="separator">- Contact --------------------------------------</text>
-        <text x="380" y="288"><tspan class="title">Email.Personal:</tspan>          yousifamr811@gmail.com</text>
-        <text x="380" y="304"><tspan class="title">LinkedIn:</tspan>                linkedin.com/in/yousif-amr</text>
+        <text x="28" y="272" class="separator">- Contact --------------------------------------</text>
+        <text x="28" y="288"><tspan class="title">Email.Personal:</tspan>          contact@yousifamr.com</text>
+        <text x="28" y="304"><tspan class="title">LinkedIn:</tspan>                linkedin.com/in/yousif-amr</text>
         
-        <text x="380" y="336" class="separator">- GitHub Stats ---------------------------------</text>
-        <text x="380" y="352"><tspan class="title">Repos:</tspan>                   {repos}</text>
-        <text x="380" y="368"><tspan class="title">Commits:</tspan>                 {formatted_commits}</text>
-        <text x="380" y="384"><tspan class="title">LinesOfCodeWritten:</tspan>      {formatted_loc}</text>
+        <text x="28" y="336" class="separator">- GitHub Stats ---------------------------------</text>
+        <text x="28" y="352"><tspan class="title">Repos:</tspan>                   {repos}</text>
+        <text x="28" y="368"><tspan class="title">Commits:</tspan>                 {formatted_commits}</text>
+        <text x="28" y="384"><tspan class="title">LinesOfCodeWritten:</tspan>      {formatted_loc}</text>
     </g>
     </svg>"""
 
