@@ -87,11 +87,11 @@
   <text x="32" y="374" class="stat-lbl">Repos</text>
 
   <rect x="136" y="330" width="106" height="58" rx="7" class="stat-box"/>
-  <text x="148" y="356" class="stat-val">182</text>
+  <text x="148" y="356" class="stat-val">183</text>
   <text x="148" y="374" class="stat-lbl">Commits</text>
 
   <rect x="252" y="330" width="118" height="58" rx="7" class="stat-box"/>
-  <text x="264" y="356" class="stat-val">162,240</text>
+  <text x="264" y="356" class="stat-val">162,274</text>
   <text x="264" y="374" class="stat-lbl">Lines Added</text>
 
   <rect x="20" y="412" width="22" height="10" rx="2" fill="#ff5f56"/>
