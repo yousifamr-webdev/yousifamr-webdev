@@ -73,7 +73,7 @@
   <text x="28" y="122" class="mono"><tspan class="key">Role:</tspan>      Full-Stack Software Engineer</text>
   <text x="28" y="144" class="mono"><tspan class="key">Location:</tspan>  Cairo, Egypt</text>
   <text x="28" y="166" class="mono"><tspan class="key">OS / IDE:</tspan>  Caffeine · VS Code</text>
-  <text x="28" y="188" class="mono"><tspan class="key">Uptime:</tspan>    24y 6m 0d</text>
+  <text x="28" y="188" class="mono"><tspan class="key">Uptime:</tspan>    24y 6m 1d</text>
 
   <text x="410" y="100" class="mono section">STACK</text>
   <text x="410" y="122" class="mono"><tspan class="key">Languages:</tspan> TypeScript, JS, PHP, SQL</text>
@@ -90,11 +90,11 @@
   <text x="44" y="297" class="stat-lbl">Repositories</text>
 
   <rect x="226" y="252" width="184" height="58" rx="7" class="stat-box"/>
-  <text x="242" y="278" class="stat-val">183</text>
+  <text x="242" y="278" class="stat-val">186</text>
   <text x="242" y="297" class="stat-lbl">Commits</text>
 
   <rect x="424" y="252" width="204" height="58" rx="7" class="stat-box"/>
-  <text x="440" y="278" class="stat-val">162,274</text>
+  <text x="440" y="278" class="stat-val">163,711</text>
   <text x="440" y="297" class="stat-lbl">Lines Added</text>
 
   <!-- Neofetch color swatches -->
